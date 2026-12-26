@@ -1,9 +1,18 @@
 # ICT-Lab-Portfolio-2026-CE-09
+
+## Object
+
 To arrange my lab Tasks
 
-**Tatheer Fatima**
+# student information
 
-**2026-CE-09**
+Name: **Tatheer Fatima**
+
+Roll no: **2026-CE-09**
+
+Subject : **AICT**
+
+Teacher : **Ms Aqsa**
 ## Folders
 Ms Word [ Lab task 1 ]
 
